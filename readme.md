@@ -1,1 +1,1 @@
-read me for github
+parole d'ordine : postons,pistons,parola.
