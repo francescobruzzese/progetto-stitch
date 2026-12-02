@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex &amp; Pistons — Underground Editorial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="material-symbols-outlined brand-icon">local_fire_department</span>
+        <span class="brand-name">Apex &amp; Pistons</span>
+      </div>
+      <button class="avatar-btn" type="button" aria-label="Profilo" data-tab-target="profile">
+        <span class="material-symbols-outlined">person</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+
+    <!-- PUBLIC MODE -->
+    <section id="public-mode">
+
+      <!-- Tab: EXPLORE -->
+      <div id="tab-explore" class="tab-panel active">
+        <form id="search-form" class="search-box">
+          <span class="material-symbols-outlined search-icon">search</span>
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Cerca componenti, guide, raduni..."
+            autocomplete="off"
+          />
+          <button class="search-submit" type="submit" aria-label="Cerca">
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </button>
+        </form>
+
+        <!-- Featured Hero -->
+        <article class="hero-card" data-article="exhaust">
+          <div class="hero-image" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBiazisLif2Cm57SmgJIBO5RCl2v9Z3yEN_XQ019hfua528VZ8_CtkXUgTIxH9dNjsEpqH3-7imtOBBEFaa23rLziEvqvSB9xfRplt528sEBDZzFRJKL_3gBneKlv2i-LGzKbTlOsG4aJdqHAb3Z44M8kau25R79wFlF-u80p-kIcn9NW92XGlD5DsmDTs5pcYpeSZGJ6EuUA3m5wJP6hzfumzodtZjgOttVBQE87gf');"></div>
+          <div class="hero-gradient"></div>
+          <div class="hero-body">
+            <div class="hero-meta">
+              <span class="badge">LEGAL GUIDE</span>
+              <span class="meta-time">4 MIN READ</span>
+            </div>
+            <h1 class="hero-title">Navigating EU Exhaust Standards &amp; Homologation</h1>
+            <p class="hero-desc">Everything you need to know about keeping your custom exhaust system street-legal without sacrificing the roar.</p>
+          </div>
+        </article>
+
+        <!-- Dispatches -->
+        <div class="section-head">
+          <h2>Latest Dispatches</h2>
+          <button id="reset-filter" class="link-btn" type="button">VIEW ALL</button>
+        </div>
+
+        <div id="dispatch-list" class="dispatch-list">
+          <article class="dispatch-card" data-tags="suspension camber ride height coilover assetto">
+            <div class="dispatch-thumb" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAznjtp8G5Zemzpy_57v-Q-_nLZoDeQCwI5U-N2boTY9dS7EdNcXj8U4KqMevbNwSxSoBD42plw2nWs0T-F9Zs0x1BD1JW36bduNboiueYpOdxI2c_xRNYrxBo4C9QciHZ6ZeScM6zLGdGb6vTAsPzI-1ubCb3nSDrJI8iI4ECeSF2P177aurk1IedXbkWEzXznRlvU9jUpuNTVmIwsYrjGELyDiqVy8z_Fv35uOCqZ');"></div>
+            <div class="dispatch-info">
+              <span class="tag">SUSPENSION</span>
+              <h3>Mastering Camber &amp; Ride Height</h3>
+              <p>A professional guide to track-ready geometry.</p>
+            </div>
+          </article>
+
+          <article class="dispatch-card" data-tags="track days monza spa calendario raduni">
+            <div class="dispatch-thumb" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDqTjtElQf4qM4NYGlxlTCAU_XyyYKsZ9l2ECjHwKYGu8RH9NQqZGTvXYyIOQ6qTmq-9NN0jXRDe2TBV9NeF7XOL05JLGNL4GmqAz6H_YaStMTE8wmEVSVv70szJjDp_OveZs1LyMMVilsvqtW6DIRXDvSqhGFp0IA_DsoZD3eshKm9wJH5mP_aHSqZ20o9icNABmn-i-w1pKBydjwJypEeo6UAsGDRVteZ7CcgaI8f');"></div>
+            <div class="dispatch-info">
+              <span class="tag">TRACK DAYS</span>
+              <h3>Official Track Day Calendar Q3</h3>
+              <p>Book your slots for Monza and Spa-Francorchamps.</p>
+            </div>
+          </article>
+
+          <article class="dispatch-card" data-tags="engine tuning ecu remapping afr turbo motore">
+            <div class="dispatch-thumb" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZ8sOV9q2ij15tE12AniST6khcPlP2X8tewUBICz4QJ_38t0nowhPPAzkfy75QmDh3eLXI8SUSe7vNkD0VdXfMIbqYqt9w-ocsjFhyDUxZL2raNCroygQvIz_kRoZC8q-bg4ORTZnHSUvuUivrcYGlDFLdVD4lknr7Q3pu-mQn5wzuytayrrLHs3HZVwgQsJKcN-sfywrGD3zS-ZjqVqh0L1rjGyHQmWPfNKQA3nIn');"></div>
+            <div class="dispatch-info">
+              <span class="tag">ENGINE TUNING</span>
+              <h3>ECU Remapping: Myths vs Reality</h3>
+              <p>Understanding safe AFR targets and reliability.</p>
+            </div>
+          </article>
+        </div>
+
+        <p id="empty-search" class="empty-msg hidden">Nessun risultato trovato. Prova con un altro termine o premi VIEW ALL.</p>
+      </div>
+
+      <!-- Tab: TUNING -->
+      <div id="tab-tuning" class="tab-panel">
+        <div class="section-head">
+          <h2>Tuning Specs &amp; Parts</h2>
+          <span class="badge">CATALOG</span>
+        </div>
+        <div class="spec-list">
+          <div class="spec-row">
+            <div>
+              <span class="tag">FORGED</span>
+              <h3>Twin-Scroll Ball Bearing Turbo</h3>
+              <p class="mono-sku">SKU: APX-TB-048 // MAX 2.1 BAR</p>
+            </div>
+            <strong class="mono-val">€2,450</strong>
+          </div>
+          <div class="spec-row">
+            <div>
+              <span class="tag">SUSPENSION</span>
+              <h3>2-Way Monotube Coilover Kit</h3>
+              <p class="mono-sku">SKU: APX-CS-112 // TRACK SPEC</p>
+            </div>
+            <strong class="mono-val">€1,890</strong>
+          </div>
+          <div class="spec-row">
+            <div>
+              <span class="tag">EXHAUST</span>
+              <h3>Titanium Cat-Back ECE Approved</h3>
+              <p class="mono-sku">SKU: APX-EX-009 // 92 dB</p>
+            </div>
+            <strong class="mono-val">€1,620</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: REVIEWS -->
+      <div id="tab-reviews" class="tab-panel">
+        <div class="section-head">
+          <h2>Legal &amp; Homologation</h2>
+          <span class="badge">EU NORMS</span>
+        </div>
+        <div class="card-stack">
+          <div class="info-card">
+            <span class="tag">ECE R59</span>
+            <h3>Aftermarket Exhaust Certification</h3>
+            <p>Verifica che il silenziatore riporti il marchio di omologazione europeo inciso sul corpo e il certificato cartaceo a bordo.</p>
+          </div>
+          <div class="info-card">
+            <span class="tag">NAD / TUV</span>
+            <h3>Wheel &amp; Brake Offset Clearance</h3>
+            <p>Tolleranze ammesse per carreggiata, sporgenza pneumatici e impianti frenanti maggiorati su strada pubblica.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: PROFILE -->
+      <div id="tab-profile" class="tab-panel">
+        <div class="section-head">
+          <h2>Driver Profile</h2>
+          <span class="badge">MEMBER #042</span>
+        </div>
+        <div class="info-card">
+          <span class="tag">GARAGE</span>
+          <h3>Mazda RX-7 FD3S (1994)</h3>
+          <p>Configurazione stradale/pista — 13B-REW Twin Turbo, assetto Ohlins DFV, mappa conservativa 98 ottani.</p>
+          <p class="hint-line">Tip: cerca <code>pistons</code> nella barra di ricerca per accedere alla griglia notturna.</p>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Transition Flash -->
+  <div id="glitch-overlay" class="glitch-overlay" aria-hidden="true"></div>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="Navigazione principale">
+    <div class="container bottom-nav-inner">
+      <button class="nav-item active" type="button" data-tab-target="explore">
+        <span class="material-symbols-outlined">explore</span>
+        <span>EXPLORE</span>
+      </button>
+      <button class="nav-item" type="button" data-tab-target="tuning">
+        <span class="material-symbols-outlined">tune</span>
+        <span>TUNING</span>
+      </button>
+      <button class="nav-item" type="button" data-tab-target="reviews">
+        <span class="material-symbols-outlined">gavel</span>
+        <span>REVIEWS</span>
+      </button>
+      <button class="nav-item" type="button" data-tab-target="profile">
+        <span class="material-symbols-outlined">account_circle</span>
+        <span>PROFILE</span>
+      </button>
+    </div>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
